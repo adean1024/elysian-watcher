@@ -1,7 +1,7 @@
 {
-  "status": "open",
-  "open_since": "2026-12-30T06:32:30.439826+00:00",
-  "notified_open": true,
-  "last_remind_at": "2026-12-31T12:10:12.810814+00:00",
+  "status": "paused",
+  "open_since": null,
+  "notified_open": false,
+  "last_remind_at": null,
   "last_heartbeat": "2026-12-31T11:10:02.283064+00:00"
 }
