@@ -19,10 +19,18 @@ jobs:
     timeout-minutes: 350
 
     env:
-      CHECKS_PER_RUN: 33
+      CHECKS_PER_RUN: 20
       CHECK_INTERVAL_SECONDS: 600
 
     steps:
+      - name: 增加 Swap 空间
+        run: |
+          sudo fallocate -l 4G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
+
       - name: 检出代码 (Checkout)
         uses: actions/checkout@v4
 
